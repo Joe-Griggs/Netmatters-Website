@@ -229,8 +229,9 @@
     }
     
     @media (min-width: $breakpoint-m) {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        padding: 35px 3%;
+        grid-template-columns: repeat(2, 344px);
+        justify-content: center;
+        padding: 35px 15px;
 
         > h2 {
             grid-column: 1 / 2;
@@ -261,8 +262,9 @@
     }
 
     @media (min-width: $breakpoint-l) {
-        grid-template-columns: repeat(6, minmax(0, 1fr));
-        padding: 35px 3%;
+        grid-template-columns: repeat(6, 130px);
+        justify-content: center;
+        padding: 35px 15px;
 
         > h2 {
             grid-column: 1 / 4;
@@ -297,8 +299,9 @@
     }
 
     @media (min-width: $breakpoint-xl) {
-        grid-template-columns: repeat(12, minmax(0, 1fr));
-        padding: 45px 18%;
+        grid-template-columns: repeat(12, 68px);
+        justify-content: center;
+        padding: 45px 15px;
 
         > h2 {
             grid-column: 1;
