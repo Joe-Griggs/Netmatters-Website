@@ -48,8 +48,8 @@
         color: $font-sec;
 
         svg {
-            width: 28px;
-            height: 28px;
+            width: 24px;
+            height: 24px;
             fill: currentColor;
 
             &:hover {
@@ -152,8 +152,8 @@
             border-left: none;
 
             svg {
-                height: 30px;
-                width: 30px;
+                height: 32px;
+                width: 32px;
             }
         }
     }
@@ -712,8 +712,8 @@ body > .header {
             }
 
             svg {
-                width: 28px;
-                height: 28px;
+                width: 32px;
+                height: 32px;
                 fill: white;
             }
         }
@@ -770,8 +770,8 @@ body > .header {
             }
 
             svg {
-                width: 28px;
-                height: 28px;
+                width: 24px;
+                height: 24px;
                 fill: currentColor;
             }
         }
@@ -819,7 +819,7 @@ body > .header {
         }
 
         #support svg,
-        #contact-2 svg { fill: currentColor; width: 28px; height: 28px; }
+        #contact-2 svg { fill: currentColor; width: 24px; height: 24px; }
 
         .search {
             display: none;
@@ -843,8 +843,8 @@ body > .header {
             }
 
             svg {
-                width: 28px;
-                height: 28px;
+                width: 32px;
+                height: 32px;
                 fill: white;
             }
         }
