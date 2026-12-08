@@ -133,6 +133,29 @@
             line-height: 1;
         }
     }
+
+}
+
+.client-carousel {
+    overflow-x: clip;
+    overflow-y: visible;
+    background-color: rgb(247, 247, 247);
+}
+
+.client-carousel__track {
+    display: flex;
+    width: max-content;
+    gap: 2em;
+    transition: transform 500ms ease;
+
+    > .clients {
+        flex: 0 0 max-content;
+        width: max-content;
+    }
+
+    &.is-resetting {
+        transition: none;
+    }
 }
 
 @media (max-width: 991px) {

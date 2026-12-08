@@ -805,6 +805,26 @@ footer .copyright p {
   line-height: 1;
 }
 
+.client-carousel {
+  overflow-x: clip;
+  overflow-y: visible;
+  background-color: rgb(247, 247, 247);
+}
+
+.client-carousel__track {
+  display: flex;
+  width: max-content;
+  gap: 2em;
+  transition: transform 500ms ease;
+}
+.client-carousel__track > .clients {
+  flex: 0 0 max-content;
+  width: max-content;
+}
+.client-carousel__track.is-resetting {
+  transition: none;
+}
+
 @media (max-width: 991px) {
   .clients .client.is-open img {
     filter: grayscale(0);
@@ -3365,5 +3385,3 @@ body > .cookie-popup {
     grid-row: 1;
   }
 }
-
-/*# sourceMappingURL=styles.css.map */
