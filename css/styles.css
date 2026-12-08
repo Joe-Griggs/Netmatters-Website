@@ -517,7 +517,7 @@ footer .copyright p {
 .banner {
   --banner-image: url("../img/building.jpeg");
   min-height: 550px;
-  background: linear-gradient(90deg, rgba(0, 0, 0, 0.65) 0%, rgba(0, 0, 0, 0.45) 100%), var(--banner-image) center/cover;
+  background: linear-gradient(90deg, rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 80%), var(--banner-image) center/cover;
 }
 
 .banner--grey {
@@ -3372,3 +3372,5 @@ body > .cookie-popup {
     grid-row: 1;
   }
 }
+
+/*# sourceMappingURL=styles.css.map */
