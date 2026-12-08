@@ -694,14 +694,21 @@ footer .copyright p {
   }
 }
 .clients {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
+  display: block;
   overflow-x: clip;
   overflow-y: visible;
   padding: 4rem 2rem;
-  gap: 6em;
   background-color: rgb(247, 247, 247);
+}
+.clients .splide__track {
+  overflow: visible;
+}
+.clients .splide__list {
+  align-items: center;
+}
+.clients .splide__slide {
+  flex: 0 0 auto;
+  width: auto;
 }
 .clients img {
   display: block;
@@ -803,26 +810,6 @@ footer .copyright p {
 .clients .client .case-study-arrow {
   font-size: 22px;
   line-height: 1;
-}
-
-.client-carousel {
-  overflow-x: clip;
-  overflow-y: visible;
-  background-color: rgb(247, 247, 247);
-}
-
-.client-carousel__track {
-  display: flex;
-  width: max-content;
-  gap: 2em;
-  transition: transform 500ms ease;
-}
-.client-carousel__track > .clients {
-  flex: 0 0 max-content;
-  width: max-content;
-}
-.client-carousel__track.is-resetting {
-  transition: none;
 }
 
 @media (max-width: 991px) {

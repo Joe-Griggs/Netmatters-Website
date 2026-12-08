@@ -1,13 +1,23 @@
 .clients {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
+    display: block;
     overflow-x: clip;
     overflow-y: visible;
     padding: 4rem 2rem;
-    gap: 6em;
 
     background-color: rgb(247, 247, 247);
+
+    .splide__track {
+        overflow: visible;
+    }
+
+    .splide__list {
+        align-items: center;
+    }
+
+    .splide__slide {
+        flex: 0 0 auto;
+        width: auto;
+    }
 
     img {
         display: block;
@@ -134,28 +144,6 @@
         }
     }
 
-}
-
-.client-carousel {
-    overflow-x: clip;
-    overflow-y: visible;
-    background-color: rgb(247, 247, 247);
-}
-
-.client-carousel__track {
-    display: flex;
-    width: max-content;
-    gap: 2em;
-    transition: transform 500ms ease;
-
-    > .clients {
-        flex: 0 0 max-content;
-        width: max-content;
-    }
-
-    &.is-resetting {
-        transition: none;
-    }
 }
 
 @media (max-width: 991px) {
