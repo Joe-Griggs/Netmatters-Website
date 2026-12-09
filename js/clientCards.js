@@ -2,6 +2,7 @@ document.querySelectorAll('.clients.splide').forEach(function(carousel) {
     const slider = new Splide(carousel, {
         type: 'loop',
         autoplay: true,
+        drag: false,
         interval: 5000,
         autoWidth: true,
         perMove: 1,
@@ -14,7 +15,7 @@ document.querySelectorAll('.clients.splide').forEach(function(carousel) {
 });
 
 const clientCarousel = document.querySelector('#client-carousel');
-const smallScreen = window.matchMedia('(max-width: 991px)');
+const smallScreen = window.matchMedia('(max-width: 1259px)');
 
 clientCarousel.addEventListener('click', function(event) {
     const card = event.target.closest('.client');
