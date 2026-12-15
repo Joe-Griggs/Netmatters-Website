@@ -15,7 +15,7 @@ document.querySelectorAll('.clients.splide').forEach(function(carousel) {
 });
 
 const clientCarousel = document.querySelector('#client-carousel');
-const smallScreen = window.matchMedia('(max-width: 1259px)');
+const smallScreen = window.matchMedia('(max-width: 1377px)');
 
 clientCarousel.addEventListener('click', function(event) {
     const card = event.target.closest('.client');
@@ -25,6 +25,7 @@ clientCarousel.addEventListener('click', function(event) {
     }
 
     event.preventDefault();
+    event.stopPropagation();
 
     if (smallScreen.matches) {
         const shouldOpen = !card.classList.contains('is-open');
@@ -32,5 +33,13 @@ clientCarousel.addEventListener('click', function(event) {
             openCard.classList.remove('is-open');
         });
         card.classList.toggle('is-open', shouldOpen);
+    }
+});
+
+document.addEventListener('click', function(event) {
+    if (smallScreen.matches && !event.target.closest('.client-info')) {
+        clientCarousel.querySelectorAll('.client.is-open').forEach(function(openCard) {
+            openCard.classList.remove('is-open');
+        });
     }
 });
