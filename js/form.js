@@ -11,7 +11,7 @@ if (form && requiredMessage) {
             form.reportValidity();
         } else {
             event.preventDefault();
-            window.location.href = 'index.html';
+            window.location.href = 'index.php';
         }
     });
 }

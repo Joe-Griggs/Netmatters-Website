@@ -1,20 +1,22 @@
         <div class="header">
             <header class="header-top">
                 <div id="header-logo">
-                    <img src="img/nmlogoblue.png" alt="Netmatters Logo">
+                    <a href="index.php" aria-label="Netmatters home">
+                        <img src="img/nmlogoblue.png" alt="Netmatters Logo">
+                    </a>
                 </div> <!--Header hides when scrolling down and appears when coming up-->
                 <div id="contact">
-                    <a id="head-contact-phone" href="contact.html" aria-label="contact">
+                    <a id="head-contact-phone" href="contact.php" aria-label="contact">
                        <svg aria-hidden="true" viewBox="0 0 32 32"><use href="SVG/symbol-defs.svg#icon-paperplane"></use></svg>
                     </a>
                 </div>
                 <div id="support">
-                    <a id="head-support" class="header-action header-action--support" href="contact.html" aria-label="Support">
+                    <a id="head-support" class="header-action header-action--support" href="contact.php" aria-label="Support">
                         <svg aria-hidden="true" viewBox="0 0 32 32"><use href="SVG/symbol-defs.svg#icon-mouse"></use></svg>SUPPORT
                     </a>
                 </div>
                 <div id="contact-2">
-                    <a id="head-contact" class="header-action header-action--contact" href="contact.html" aria-label="Contact">
+                    <a id="head-contact" class="header-action header-action--contact" href="contact.php" aria-label="Contact">
                         <svg aria-hidden="true" viewBox="0 0 32 32"><use href="SVG/symbol-defs.svg#icon-paperplane"></use></svg>CONTACT
                     </a>
                 </div>
