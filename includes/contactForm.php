@@ -13,7 +13,7 @@
                         <p>To log a critical task, you will need to call our main line number and select Option 2 to leave an Out of Hours voicemail. A technician will contact you on the number provided within 45 minutes of your call.</p>
                     </details>
                 </div>
-                <form class="contact-form">
+                <form class="contact-form" action="contact.php" method="post">
                     <div class="contact-fields">
                         <div class="contact-field">
                             <label for="contact-name">Your Name <span class="required-star">*</span></label>

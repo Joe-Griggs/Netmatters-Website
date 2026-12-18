@@ -9,9 +9,6 @@ if (form && requiredMessage) {
             event.preventDefault();
             requiredMessage.hidden = false;
             form.reportValidity();
-        } else {
-            event.preventDefault();
-            window.location.href = 'index.php';
         }
     });
 }
