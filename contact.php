@@ -4,7 +4,10 @@ use Dotenv\Dotenv;
 
 session_start();
 
-$dotenv = Dotenv::createImmutable(__DIR__);
+$envFile = $_SERVER['SERVER_NAME'] === 'localhost'
+    ? '.env'
+    : '.env.production';
+$dotenv = Dotenv::createImmutable(__DIR__, $envFile);
 $dotenv->load();
 
 $pdo = require __DIR__ . '/config/database.php';
