@@ -1,0 +1,21 @@
+<?php
+require_once realpath(__DIR__ . "/vendor/autoload.php");
+use Dotenv\Dotenv;
+$dotenv = Dotenv::createImmutable(__DIR__);
+$dotenv->load();
+
+$pdo = require __DIR__ . '/config/database.php';
+?>
+
+<?php require_once 'includes/head.php'; ?>
+<?php require_once 'includes/header.php'; ?>
+<?php require_once 'includes/sidenav.php'; ?>
+<main>
+    <?php require_once 'includes/hero.php'; ?>
+    <?php require_once 'includes/services.php'; ?>
+    <?php require_once 'includes/awards.php'; ?>
+    <?php require_once 'includes/info.php'; ?>
+    <?php require_once 'includes/news.php'; ?>
+    <?php require_once 'includes/clients.php'; ?>
+</main>
+<?php require_once 'includes/footer.php'; ?>
