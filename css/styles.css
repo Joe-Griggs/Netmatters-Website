@@ -3210,6 +3210,37 @@ body > .cookie-popup {
   background: #e6e7e9;
   color: #333645;
 }
+.contact-page .contact-info .contact-form [role=status],
+.contact-page .contact-info .contact-form [role=alert] {
+  margin: 0 0 16px;
+  padding: 12px 16px;
+  border: 1px solid;
+  border-left-width: 4px;
+  border-right-width: 4px;
+  border-radius: 4px;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.contact-page .contact-info .contact-form [role=status] {
+  border-color: #a6f4c5;
+  border-left-color: #039855;
+  border-right-color: #039855;
+  background: #ecfdf3;
+  color: #05603a;
+}
+.contact-page .contact-info .contact-form [role=alert] {
+  border-color: #fecdca;
+  border-left-color: #d92d20;
+  border-right-color: #d92d20;
+  background: #fef3f2;
+  color: #912018;
+}
+.contact-page .contact-info .contact-form .field-error {
+  margin-top: 6px;
+  color: #912018;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
 .contact-page .contact-info .contact-form .required-star {
   color: #d00;
 }
@@ -3237,6 +3268,10 @@ body > .cookie-popup {
   background: white;
   font: inherit;
   font-size: 1.2rem;
+}
+.contact-page .contact-info .contact-form .contact-field input[aria-invalid=true],
+.contact-page .contact-info .contact-form .contact-field textarea[aria-invalid=true] {
+  border-color: #d92d20;
 }
 .contact-page .contact-info .contact-form .contact-field input {
   min-height: 40px;
@@ -3300,6 +3335,10 @@ body > .cookie-popup {
 }
 .contact-page .contact-info .contact-form .contact-submit span {
   font-size: 1rem;
+}
+.contact-page .contact-info .contact-form .contact-submit .required-message {
+  color: #912018;
+  font-weight: 600;
 }
 
 @media (min-width: 768px) {
