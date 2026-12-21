@@ -2,7 +2,7 @@
 require_once realpath(__DIR__ . "/vendor/autoload.php");
 use Dotenv\Dotenv;
 
-$envFile = $_SERVER['SERVER_NAME'] === 'localhost'
+$envFile = strcasecmp($_SERVER['SERVER_NAME'] ?? '', 'localhost') === 0
     ? '.env'
     : '.env.production';
 $dotenv = Dotenv::createImmutable(__DIR__, $envFile);
