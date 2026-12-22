@@ -1,7 +1,11 @@
 <?php
 require_once realpath(__DIR__ . "/vendor/autoload.php");
 use Dotenv\Dotenv;
-$dotenv = Dotenv::createImmutable(__DIR__);
+
+$isLocal = strcasecmp($_SERVER['SERVER_NAME'] ?? '', 'localhost') === 0;
+$envDirectory = $isLocal ? __DIR__ : dirname(__DIR__, 2) . '/private';
+$envFile = $isLocal ? '.env' : '.env.production';
+$dotenv = Dotenv::createImmutable($envDirectory, $envFile);
 $dotenv->load();
 
 $pdo = require __DIR__ . '/config/database.php';
