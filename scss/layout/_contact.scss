@@ -122,19 +122,22 @@
                 margin-top: 22px;
                 color: #333645;
 
-                summary {
+                .contact-hours-toggle {
                     display: flex;
                     align-items: center;
                     justify-content: flex-start;
                     gap: 8px;
+                    padding: 0;
+                    border: 0;
+                    background: transparent;
+                    color: inherit;
+                    font: inherit;
+                    text-align: left;
                     cursor: pointer;
-                    list-style: none;
                     font-size: 1.2rem;
                     font-weight: $font-weight-semibold;
 
                     &:hover { text-decoration: underline; }
-
-                    &::-webkit-details-marker { display: none; }
 
                     &::after {
                         width: 7px;
@@ -146,7 +149,11 @@
                         content: "";
                         transform: rotate(45deg);
                     }
+
+                    &[aria-expanded="true"]::after { transform: rotate(225deg); }
                 }
+
+                .contact-hours-content[hidden] { display: none; }
 
                 p {
                     width: auto;
@@ -165,7 +172,6 @@
                 }
             }
 
-            .contact-hours[open] summary::after { transform: rotate(225deg); }
         }
 
         .contact-form {

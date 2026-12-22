@@ -119,7 +119,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         'formError' => $formError,
         'successMessage' => $successMessage,
     ];
-    header('Location: contact.php', true, 303);
+    header('Location: contact-us.php', true, 303);
     exit;
 }
 

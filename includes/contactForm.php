@@ -6,14 +6,18 @@
                     <a class="contact-highlight" href="tel:01603515007">01603 515007</a>
                     <h2>Business hours:</h2>
                     <p>Monday - Friday 07:00 - 18:00</p>
-                    <details class="contact-hours">
-                        <summary>Out of Hours IT Support</summary>
-                        <p>Netmatters IT are offering an Out of Hours service for Emergency and Critical tasks.</p>
-                        <p class="contact-hours-times">Monday - Friday 18:00 - 22:00<br>Saturday 08:00 - 16:00<br>Sunday 10:00 - 18:00</p>
-                        <p>To log a critical task, you will need to call our main line number and select Option 2 to leave an Out of Hours voicemail. A technician will contact you on the number provided within 45 minutes of your call.</p>
-                    </details>
+                    <div class="contact-hours">
+                        <button class="contact-hours-toggle" type="button" aria-expanded="false" aria-controls="contact-hours-content">
+                            Out of Hours IT Support
+                        </button>
+                        <div class="contact-hours-content" id="contact-hours-content" hidden>
+                            <p>Netmatters IT are offering an Out of Hours service for Emergency and Critical tasks.</p>
+                            <p class="contact-hours-times">Monday - Friday 18:00 - 22:00<br>Saturday 08:00 - 16:00<br>Sunday 10:00 - 18:00</p>
+                            <p>To log a critical task, you will need to call our main line number and select Option 2 to leave an Out of Hours voicemail. A technician will contact you on the number provided within 45 minutes of your call.</p>
+                        </div>
+                    </div>
                 </div>
-                <form class="contact-form" action="contact.php" method="post">
+                <form class="contact-form" action="contact-us.php" method="post">
                     <?php if ($successMessage !== ''): ?>
                         <p role="status"><?= htmlspecialchars($successMessage, ENT_QUOTES, 'UTF-8') ?></p>
                     <?php endif; ?>

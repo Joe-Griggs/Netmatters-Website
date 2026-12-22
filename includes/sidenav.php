@@ -1,6 +1,6 @@
 <nav class="side-nav">
             <div class="side-nav-mobile-services">
-                <a class="side-nav-contact" href="contact.php">CONTACT US</a>
+                <a class="side-nav-contact" href="contact-us.php">CONTACT US</a>
                 <div class="side-nav-services">
                     <section class="side-nav-card side-nav-consultancy">
                         <div class="side-nav-card-heading"><svg aria-hidden="true" viewBox="0 0 32 32"><use href="SVG/symbol-defs.svg#icon-laptop"></use></svg><h3><span class="side-nav-title-small">Consultancy</span><span class="side-nav-title-large">&amp; Development</span></h3></div>
@@ -89,7 +89,7 @@
                 <a href="#">Laptops 4 Learning</a>
             </section>
             <section class="side-nav-group">
-                <h3><a class="side-nav-heading-link" href="contact.php">CONTACT US</a></h3>
+                <h3><a class="side-nav-heading-link" href="contact-us.php">CONTACT US</a></h3>
                 <a href="#">Cambridge Office</a>
                 <a href="#">Wymondham Office</a>
                 <a href="#">Great Yarmouth Office</a>

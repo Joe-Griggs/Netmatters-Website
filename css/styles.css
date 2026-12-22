@@ -2082,10 +2082,17 @@ footer .copyright p {
 .header-top #contact {
   padding: 0 9px;
 }
-.header-top #contact a {
+.header-top #contact #header-contact {
   width: 40px;
   padding: 0;
   justify-content: center;
+  color: #323544;
+}
+.header-top #contact #header-contact svg {
+  width: 36px;
+  height: 36px;
+  fill: currentColor;
+  padding-bottom: 5px;
 }
 .header-top a {
   display: flex;
@@ -3159,23 +3166,25 @@ body > .cookie-popup {
   margin-top: 22px;
   color: #333645;
 }
-.contact-page .contact-info .contact-summary .contact-hours summary {
+.contact-page .contact-info .contact-summary .contact-hours .contact-hours-toggle {
   display: flex;
   align-items: center;
   justify-content: flex-start;
   gap: 8px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
   cursor: pointer;
-  list-style: none;
   font-size: 1.2rem;
   font-weight: 600;
 }
-.contact-page .contact-info .contact-summary .contact-hours summary:hover {
+.contact-page .contact-info .contact-summary .contact-hours .contact-hours-toggle:hover {
   text-decoration: underline;
 }
-.contact-page .contact-info .contact-summary .contact-hours summary::-webkit-details-marker {
-  display: none;
-}
-.contact-page .contact-info .contact-summary .contact-hours summary::after {
+.contact-page .contact-info .contact-summary .contact-hours .contact-hours-toggle::after {
   width: 7px;
   height: 7px;
   flex: 0 0 7px;
@@ -3184,6 +3193,12 @@ body > .cookie-popup {
   border-bottom: 2px solid currentColor;
   content: "";
   transform: rotate(45deg);
+}
+.contact-page .contact-info .contact-summary .contact-hours .contact-hours-toggle[aria-expanded=true]::after {
+  transform: rotate(225deg);
+}
+.contact-page .contact-info .contact-summary .contact-hours .contact-hours-content[hidden] {
+  display: none;
 }
 .contact-page .contact-info .contact-summary .contact-hours p {
   width: auto;
@@ -3198,9 +3213,6 @@ body > .cookie-popup {
   font-weight: 500;
   line-height: 1.8;
   letter-spacing: 0.02em;
-}
-.contact-page .contact-info .contact-summary .contact-hours[open] summary::after {
-  transform: rotate(225deg);
 }
 .contact-page .contact-info .contact-form {
   display: flex;

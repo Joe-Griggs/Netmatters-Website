@@ -93,7 +93,6 @@
                 Sitemap</p>
             </div>
         </footer>
-        <?php if (!($contactPage ?? false)): ?>
         <div class="cookie-popup" id="cookie-popup">
             <section class="cookie-box" role="dialog" aria-modal="true" aria-labelledby="cookie-title">
                 <div class="cookie-header">
@@ -108,7 +107,6 @@
                 </div>
             </section>
         </div>
-        <?php endif; ?>
 
         <?php if ($contactPage ?? false): ?>
         <script src="js/side-nav.js"></script>
@@ -120,7 +118,7 @@
         <script src="js/side-nav.js"></script>
         <script src="js/header.js"></script>
         <script src="js/clientCards.js"></script>
-        <script src="js/cookie.js"></script>
         <?php endif; ?>
+        <script src="js/cookie.js"></script>
     </body>
 </html>
